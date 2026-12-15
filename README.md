@@ -4,47 +4,7 @@
 
 A professional AI-powered business intelligence platform designed for small Indian merchants, kirana shop owners, local retailers, and MSMEs. Transform ordinary digital transaction data into meaningful business intelligence.
 
-![Status](https://img.shields.io/badge/status-Phase%201%20Complete-success)
-![React](https://img.shields.io/badge/React-19-blue)
-![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue)
-![Tailwind](https://img.shields.io/badge/Tailwind-4.3-blue)
 
-## 🎯 Overview
-
-Paytm Vyapaar AI helps merchants understand their business performance through:
-- **Transaction Analytics** - Visualize sales trends and patterns
-- **AI-Powered Insights** - Get actionable business intelligence
-- **Sales Forecasting** - Predict future revenue
-- **Voice Interaction** - Ask questions in Hindi, English, and Hinglish
-
-This is a hackathon prototype using realistic fictional merchant transaction data.
-
-## ✨ Features
-
-### Current (Phase 1 - Dashboard) ✅
-
-- **Professional Dashboard** with Paytm-inspired design
-- **KPI Metrics** - Sales, transactions, averages, growth
-- **Interactive Charts** - Revenue and transaction trends with Recharts
-- **Transaction Management** - Search and filter capabilities
-- **Business Insights** - AI-powered analysis preview
-- **Vyapaar Pulse** - Early warning system preview
-- **Responsive Layout** - Desktop-first design
-
-### Coming Soon
-
-1. **AI Business Assistant** - Answer questions using transaction data
-2. **Vyapaar Pulse** - Proactive pattern detection and alerts
-3. **Voice Vyapaar** - Multilingual voice interface
-4. **What-If Simulator** - Business scenario modeling
-5. **Advanced Reports** - Detailed analytics and exports
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-- Node.js 18+ installed
-- npm or yarn
 
 ### Installation
 
@@ -103,31 +63,6 @@ PaytmVypaarAI/
 └── PROJECT_STRUCTURE.md  # Detailed structure
 ```
 
-See [PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md) for detailed documentation.
-
-## 🎨 Design System
-
-### Colors
-- **Primary Blue:** `#00BAF2`
-- **Navy:** `#002970`
-- **Light Background:** `#F5F8FC`
-- **Text:** `#172B4D`
-- **Border:** `#E5EAF1`
-
-### Principles
-- Professional fintech SaaS aesthetic
-- Clean, structured layouts
-- Consistent spacing and typography
-- Subtle shadows and borders
-- Lucide icons throughout
-
-## 📊 Mock Data
-
-The dashboard uses realistic mock data simulating:
-- 30 days of sales with patterns (weekends, peak days)
-- Sample transactions with various payment methods
-- Business insights based on trends
-- Pulse alerts with recommendations
 
 ## 🗺 Roadmap
 
@@ -178,14 +113,3 @@ This is a hackathon project. For contributions:
 
 This project is a hackathon prototype.
 
-## 🙏 Acknowledgments
-
-- Inspired by Paytm's fintech design language
-- Built for small merchant empowerment
-- Aimed at democratizing business intelligence
-
----
-
-**Status:** Phase 1 Complete ✅  
-**Last Updated:** December 15, 2026  
-**Version:** 0.1.0
